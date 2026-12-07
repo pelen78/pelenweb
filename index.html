@@ -7,13 +7,13 @@
   <title>Pelen Montes Chávez | pelen13.com</title>
 
   <meta property="og:title" content="Pelen Montes Chávez | pelen13.com">
-  <meta property="og:description" content="Teacher, builder & creative. Marginalia · Mini Gamers Club · Nimbus · Cultura en Corto.">
+  <meta property="og:description" content="Teacher, builder & creative. Wiglo Studio · Marginalia · Mini Gamers Club · Nimbus · Cultura en Corto.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pelen13.com">
   <meta property="og:image" content="https://pelen13.com/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pelen Montes Chávez | pelen13.com">
-  <meta name="twitter:description" content="Teacher, builder & creative. Marginalia · Mini Gamers Club · Nimbus · Cultura en Corto.">
+  <meta name="twitter:description" content="Teacher, builder & creative. Wiglo Studio · Marginalia · Mini Gamers Club · Nimbus · Cultura en Corto.">
   <meta name="twitter:image" content="https://pelen13.com/og-image.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -529,6 +529,16 @@
       color: var(--spotify-accent);
     }
 
+    /* Wiglo Studio */
+    .card-wiglo {
+      background: #f3eaff;
+      color: #371848;
+      border: 1px solid #e3cef5;
+    }
+    .card-wiglo .card-tag { background: #e7d5fc; }
+    .card-wiglo .card-arrow { color: #72259b; }
+    .wiglo-mascot { width: clamp(72px, 12vw, 120px); height: auto; border-radius: 22%; }
+
     /* Marginalia */
     .card-marg {
       background: var(--marg-bg);
@@ -837,6 +847,17 @@
         <h2 class="card-title">Marginalia</h2>
         <p class="card-desc">Visual reading guides: books, ideas and notes worth keeping. A personal library, one page at a time.</p>
         <span class="card-arrow">Start reading <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+
+      <!-- Wiglo Studio -->
+      <a href="https://wiglostudio.com/" target="_blank" rel="noopener noreferrer" class="project-card card-wide card-wiglo reveal">
+        <div class="card-left">
+          <span class="card-tag">Animation</span>
+          <h2 class="card-title">Wiglo Studio</h2>
+          <p class="card-desc">I built Wiglo for my students to learn animation. Draw a character, give it layers, and use keyframes to make it move.</p>
+          <span class="card-arrow">Open Wiglo Studio <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </div>
+        <img class="wiglo-mascot" src="wiglo-studio.png" width="180" height="180" loading="lazy" alt="">
       </a>
 
       <!-- Nimbus Weather -->
